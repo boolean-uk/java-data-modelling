@@ -1,3 +1,12 @@
+- As a customer, so I can go see a movie, I want to book tickets online.
 - As a customer, so I can receive my tickets, I want to provide my contact information.
+- As a customer, so I can see tickets digitally, I want to recive tickets via email.
 - As a customer, so I can decide which movie I want to watch, I want to see a list of movies.
+- As a customer, so I can plan my visit, I want to see abailable showtimes for every movie.
+- As a customer, so I can sit where I want, I want to select seats when booking.
+- As a customer, so I can see the latest films, I want the list of movies to be updated on a regular.
+
 - As an admin, so I can manage the movies shown at the cinema, I want to update the list of movies.
+- As an admin, so I can schedule films appropriately, I want to assign movies to screens and times.
+- As an admin, so I can keep track of business, I want to see records of customers and their ticket purchases.
+- As an admin, so I can grow the business, I want to be able to add new screens
